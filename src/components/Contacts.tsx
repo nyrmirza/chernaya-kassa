@@ -4,8 +4,7 @@ import { useI18n } from '../i18n';
 import { openStoreReview } from '../lib/review';
 import { Button, Card, Hint, SectionHead } from './ui';
 
-// Контакты для идей и сотрудничества.
-export const CONTACT_WHATSAPP = '77477887572'; // +7 747 788 75 72
+// Связь с разработчиком: только почта (07.12.2026 — телефон и WhatsApp убраны).
 export const CONTACT_EMAIL = 'nurbakytuly@gmail.com';
 
 export function Contacts() {
@@ -26,12 +25,6 @@ export function Contacts() {
       <SectionHead title={t('contacts.title')} />
       <Hint>{t('contacts.hint')}</Hint>
       <View style={{ gap: 8, marginTop: 4 }}>
-        <Button
-          title={t('contacts.whatsapp')}
-          onPress={() =>
-            open(`https://wa.me/${CONTACT_WHATSAPP}?text=${encodeURIComponent(subject + ': ')}`, '+7 747 788 75 72')
-          }
-        />
         <Button kind="primary" title={t('contacts.rate')} onPress={openStoreReview} />
         <Button
           title={t('contacts.email')}
